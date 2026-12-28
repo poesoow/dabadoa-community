@@ -1,5 +1,7 @@
 # DABADOA Community
 
+[![Sponsor POESOOW on GitHub](docs/images/sponsor.svg)](https://github.com/sponsors/poesoow)
+
 [한국어](README.ko.md) · [Sample CSV](examples/registers.csv) · [Apache-2.0](LICENSE)
 
 **Configure one PLC and 1–16 tags in your browser. Compare temperature and pressure on one live chart.** Community 0.3.0 writes CSV locally. No database, account, telemetry or cloud connection is required.
@@ -125,6 +127,12 @@ Append `3600` to the studio command for four tags over one hour or `1800 --max-t
 The integration test uses Python 3.10+ and loopback sockets only. On Windows use `python tests/live.py target/debug/dabadoa-community.exe`. Use [synthetic examples](CONTRIBUTING.md) in bug reports. Report sensitive issues [privately](SECURITY.md). Never share real logs or endpoint information.
 
 [Optional DABADOA Cloud demo](https://dabadoa.com/demo/?lang=en) · contact@dabadoa.com
+
+## Support development
+
+If DABADOA Community helped you check a register map or track down a missing reading, you can [sponsor POESOOW on GitHub](https://github.com/sponsors/poesoow). Your support helps me test more PLCs, maintain the project and improve the guides. Sponsorship is optional. All Community features remain free.
+
+## License
 
 Copyright 2026 DABADOA Contributors
 

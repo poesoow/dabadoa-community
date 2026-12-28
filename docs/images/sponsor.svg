@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="26" viewBox="0 0 166 26" role="img" aria-labelledby="title">
+  <title id="title">Sponsor POESOOW on GitHub</title>
+  <rect width="166" height="26" rx="6" fill="#133543"/>
+  <path d="M82 0h78q6 0 6 6v14q0 6-6 6H82Z" fill="#a51d60"/>
+  <path d="M15 20 8.7 13.6C4.3 8.8 11 4 15 9c4-5 10.7-.2 6.3 4.6Z" fill="#ff9ccc"/>
+  <g fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="52" y="17">Sponsor</text>
+    <text x="124" y="17">POESOOW</text>
+  </g>
+</svg>

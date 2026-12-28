@@ -1,5 +1,7 @@
 # DABADOA Community
 
+[![GitHub에서 POESOOW 후원하기](docs/images/sponsor.svg)](https://github.com/sponsors/poesoow)
+
 [English](README.md) · [예제 CSV](examples/registers.csv) · [Apache-2.0](LICENSE)
 
 **웹에서 PLC 한 대와 태그 1~16개를 설정하고 온도와 압력을 한 차트에서 비교하세요.** Community 0.3.0은 이 PC에서 동작하며 CSV를 로컬에 저장합니다. 계정이나 데이터베이스가 필요 없고 클라우드로 전송하지 않습니다.
@@ -136,6 +138,12 @@ python3 tests/studio.py target/debug/dabadoa-community
 통신 통합 테스트에는 Python 3.10 이상과 PC 내부 소켓만 사용합니다. Windows에서는 `python tests/live.py target/debug/dabadoa-community.exe`로 실행하세요. 오류를 제보할 때는 [가상 데이터](CONTRIBUTING.md)를 사용하고, 보안 문제는 [비공개로 제보](SECURITY.md)해 주세요. 실제 로그나 장비 주소는 공유하지 마세요.
 
 [선택 사항 · DABADOA Cloud 체험](https://dabadoa.com/demo/?lang=ko) · contact@dabadoa.com
+
+## 개발 후원
+
+DABADOA Community가 레지스터 주소를 확인하거나 데이터가 끊긴 시점을 찾는 데 도움이 됐다면 [GitHub에서 POESOOW를 후원할 수 있습니다](https://github.com/sponsors/poesoow). 후원금은 더 다양한 PLC와의 호환성 시험, 유지보수, 사용 가이드 개선에 쓰입니다. 후원은 선택 사항이며 Community의 모든 기능은 계속 무료로 사용할 수 있습니다.
+
+## 라이선스
 
 Copyright 2026 DABADOA Contributors
 
