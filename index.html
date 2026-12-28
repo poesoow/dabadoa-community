@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'">
+<title>DABADOA Community · Modbus</title>
+<link rel="stylesheet" href="style.css">
+<header><b>DABADOA <span>Community</span></b><button id="language">한국어</button></header>
+<main>
+  <small>MODBUS TCP &nbsp; / &nbsp; 01</small>
+  <h1 data-label="title"></h1>
+  <p data-label="intro"></p>
+  <nav id="samples" aria-label="Examples"></nav>
+  <section>
+    <div class="fields">
+      <label><span data-label="type"></span><select id="type"><option>uint16</option><option>int16</option><option>float32</option></select></label>
+      <label><span data-label="order"></span><select id="order"></select></label>
+      <label><span data-label="first"></span><input id="first" autocomplete="off"></label>
+      <label><span data-label="second"></span><input id="second" autocomplete="off"></label>
+      <label><span data-label="scale"></span><input id="scale" autocomplete="off"></label>
+      <label><span data-label="offset"></span><input id="offset" autocomplete="off"></label>
+    </div>
+    <div class="result" aria-live="polite">
+      <strong data-label="result"></strong>
+      <output id="result"></output>
+      <div id="formula"></div>
+      <button id="save" data-label="save"></button>
+    </div>
+  </section>
+  <p data-label="tip"></p>
+  <footer data-label="local"></footer>
+</main>
+<script src="decoder.js"></script>
+<script src="app.js"></script>
+</html>

@@ -1,0 +1,7 @@
+type,order,word1,word2,scale,offset
+uint16,AB,253,,0.1,0
+uint16,AB,625,,0.01,0
+uint16,AB,500,,0.1,-50
+int16,AB,0xFFFF,,1,0
+float32,ABCD,0x41CC,0x0000,1,0
+float32,CDAB,0,0x41CC,1,0

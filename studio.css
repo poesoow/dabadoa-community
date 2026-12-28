@@ -1,0 +1,73 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#f2f6f8;color:#123141;font:15px/1.55 system-ui,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+main,header .bar{width:min(calc(100% - 48px),1160px);margin:auto}
+header{background:white;border-bottom:1px solid #d9e4e9}
+header .bar{padding:15px 0}
+header b,.bar,.options,.check{display:flex;align-items:center;gap:10px}
+.bar{justify-content:space-between;flex-wrap:wrap}
+header b{font-size:18px;letter-spacing:.035em}
+header span,.eyebrow{color:#007465}
+header span{font-weight:500;letter-spacing:0}
+.lead{padding:28px 0 20px}
+.eyebrow{font-size:12px;font-weight:750;letter-spacing:.1em;margin:0}
+h1,h2{margin:0;line-height:1.4}
+h1{font-size:clamp(24px,3vw,32px)}
+h2{font-size:19px}
+h2 small,p,footer,.details span,#note,#caption{color:#536b79;font-size:14px;font-weight:400}
+p{margin:12px 0 0}
+#status{display:flex;align-items:center;gap:8px;padding:6px 13px;border-radius:30px;color:#395368;background:#dfe8ef}
+#status:before{content:'';width:8px;height:8px;border-radius:50%;background:currentColor}
+#status.good{color:#006951;background:#cff4e9}
+#status.warn,#alert{color:#943f0c;background:#ffead9}
+#alert{border-radius:10px;padding:12px}
+button,input,select{font:inherit;min-width:0;border:1px solid #bdcfd7;background:white;color:inherit;padding:9px 12px;border-radius:8px}
+button,select{cursor:pointer}
+button{font-size:14px;font-weight:600}
+button:not(:disabled):hover{background:#e1f5f0;color:#075044}
+button:disabled,input:disabled,select:disabled{opacity:.65;cursor:default}
+:focus-visible{outline:3px solid #3794d6;outline-offset:2px}
+.tabs{border-bottom:1px solid #cad9e0}
+.tabs div{display:flex;gap:14px}
+.tabs div button{border:none;border-radius:0;border-bottom:3px solid transparent;background:none;color:#506a7b;padding:12px 10px}
+.tabs div button.selected{color:#006e5c;border-color:#00816d}
+#stop{color:#a43822;border-color:#dd9c90}
+fieldset{margin:0;padding:0;border:0;min-width:0}
+section,.card{background:white;border:1px solid #d7e3e9;border-radius:15px}
+section{padding:22px;margin-top:16px}
+.connection,.tag{display:grid;gap:12px;align-items:end}
+.connection{grid-template-columns:1.2fr 1.5fr .8fr .7fr 1fr;margin-top:16px}
+.tag{grid-template-columns:1.6fr .8fr .85fr 1fr 1.15fr 1fr .9fr .9fr auto;margin-top:12px;padding-top:12px;border-top:1px solid #e1e9ed}
+label{display:grid;gap:6px;min-width:0;font-size:13px;color:#425e6a}
+label input,label select{color:#0d2c39;font-size:15px;width:100%;height:42px;padding:8px}
+.remove{color:#ae3925;font-size:13px;padding:0;height:42px;width:68px}
+.actions,.details{padding:18px 0}
+.check{font-size:14px}
+.check input{width:18px;height:18px;accent-color:#007761}
+.primary{background:#006f60;color:white;min-width:170px;font-size:16px;padding:12px 18px}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:12px}
+.card{padding:15px;text-align:left;font-weight:500;overflow-wrap:anywhere}
+.card[aria-pressed=false]{opacity:.58;border-style:dashed}
+.card .name{display:flex;gap:8px;align-items:center}
+.dot{display:inline-block;flex:none;width:10px;height:10px;border-radius:50%}
+.card b{font-size:26px;margin-right:5px}
+.card small{display:block;color:#556e7c;font-size:13px}
+.card .fault{color:#aa3524}
+#plot{position:relative}
+canvas{width:100%;height:clamp(230px,34vh,390px);display:block;cursor:crosshair}
+#blank{position:absolute;inset:45% 0 auto;text-align:center;color:#587887}
+#caption{display:flex;flex-wrap:wrap;gap:6px 16px;overflow-wrap:anywhere}
+#caption span{display:flex;align-items:center;gap:6px;max-width:100%}
+#file{overflow-wrap:anywhere}
+footer{padding:16px 0 24px;margin-top:18px;border-top:1px solid #d5e1e6}
+@media(max-width:1100px){.tag{grid-template-columns:repeat(4,minmax(0,1fr)) auto}.remove{grid-column:5;grid-row:1/3;align-self:center}.connection{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){
+main,header .bar{width:calc(100% - 24px)}header b{font-size:14px;gap:5px}header button{padding:7px}
+.lead{padding:16px 0 10px}.lead strong{font-size:12px}
+section{padding:13px}.connection,.tag{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tag{position:relative;padding-top:20px}.remove{grid-column:auto;grid-row:auto;width:100%;height:30px;font-size:14px}
+label input,label select{font-size:16px}.primary,.options{width:100%}
+.options select:first-child{flex:1}#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.card{padding:10px}.card b{font-size:21px}.card small{font-size:12px}.tabs div{gap:2px}.tabs div button{padding:12px 6px}
+h2{font-size:17px}#stop{font-size:13px;padding:7px}
+}

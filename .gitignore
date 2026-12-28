@@ -1,0 +1,13 @@
+/target/
+/dist/
+/logs/
+__pycache__/
+*.exe
+.env*
+*.csv
+!examples/*.csv
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DABADOA Community · Live</title>
+<link rel="stylesheet" href="live.css">
+<header><b>DABADOA <span>Community</span></b><button id="lang">한국어</button></header>
+<main>
+ <div class="line"><h1 data-i="title"></h1><strong id="status" role="status"></strong></div>
+ <p id="config"></p>
+ <section>
+   <article><label data-i="value"></label><b id="value">—</b><small id="raw"></small></article>
+   <article><label data-i="last"></label><b id="last">—</b><small id="age"></small></article>
+   <article><label data-i="samples"></label><b id="count">—</b><small id="errors"></small></article>
+ </section>
+ <article class="trend">
+   <div class="line"><h2 data-i="trend"></h2><select id="window" aria-label="Sample window"><option>30</option><option selected>120</option><option>300</option></select></div>
+   <canvas id="chart" role="img" aria-label="Value over local time"></canvas>
+   <div class="line"><small id="range"></small><small data-i="gap"></small></div>
+ </article>
+ <p id="file"></p>
+ <footer data-i="foot"></footer>
+</main>
+<script src="live.js"></script>
+</html>

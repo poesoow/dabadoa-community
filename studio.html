@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DABADOA Community · PLC</title>
+<link rel="stylesheet" href="studio.css">
+<script defer src="studio.js"></script>
+</head>
+<body>
+<header><div class="bar"><b><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="9" fill="#133543"/><path d="M5 17h5l3-9 4 14 3-9 2 4h3" stroke="#80efd2" fill="none" stroke-width="2.3" stroke-linejoin="round"/></svg>DABADOA <span>Community</span></b><button id="lang">한국어</button></div></header>
+<main>
+<div class="bar lead"><div><p class="eyebrow">MODBUS TCP &nbsp; / &nbsp; READ ONLY</p><h1 data-i="title"></h1></div>
+<strong role="status" id="status"></strong></div>
+<div class="bar tabs"><div><button id="edit" data-i="edit"></button><button id="view" data-i="view"></button></div><button id="stop" data-i="stop" hidden></button></div>
+<p id="alert" role="alert" hidden></p>
+<form id="form" autocomplete="off">
+<fieldset id="fields">
+<section>
+<div class="bar"><h2 data-i="connection"></h2><button type="button" id="demo" data-i="demo"></button></div>
+<div class="connection">
+<label><span data-i="source"></span><select id="mode"><option value="demo" data-i="sim"></option><option value="tcp">Modbus TCP</option></select></label>
+<label><span>IPv4</span><input id="ip" required placeholder="127.0.0.1" maxlength="15"></label>
+<label><span data-i="port"></span><input id="port" required type="number" min="1" max="65535" value="502"></label>
+<label>Unit ID<input id="unit" type="number" min="0" max="255" value="1" required></label>
+<label><span data-i="period"></span><input id="ms" type="number" min="500" max="60000" value="1000" required></label>
+</div>
+<p id="hint"></p>
+</section>
+<section>
+<div class="bar"><h2><span data-i="tags"></span> <small id="total"></small></h2><button type="button" id="add" data-i="add"></button></div>
+<p data-i="addressNote"></p>
+<div id="rows"></div>
+</section>
+<div class="bar actions"><label class="check"><input type="checkbox" id="remember"><span data-i="remember"></span></label><button class="primary" id="start" type="submit" disabled data-i="start"></button></div>
+</fieldset>
+</form>
+<div id="dashboard" hidden>
+<div class="bar details"><b id="meta"></b><span id="stats"></span></div>
+<div id="cards"></div>
+<section class="graph">
+<div class="bar"><h2 data-i="trend"></h2><div class="options"><select id="axis" aria-label="Y axis"><option value="actual" data-i="actual"></option><option value="relative" data-i="relative"></option></select><select id="size" aria-label="Sample window"><option>30</option><option selected>120</option><option>300</option></select></div></div>
+<div id="plot"><canvas id="chart" role="img" aria-label="Trend"></canvas><div id="blank"></div></div>
+<div id="caption"></div>
+<p id="note"></p>
+</section>
+<p id="file"></p>
+</div>
+<footer data-i="footer"></footer>
+</main>
+</body>
+</html>
