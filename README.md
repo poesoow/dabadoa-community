@@ -6,6 +6,12 @@
 
 **Configure one PLC and 1–16 tags in your browser. Compare temperature and pressure on one live chart.** Community 0.3.0 writes CSV locally. No database, account, telemetry or cloud connection is required.
 
+### Explore DABADOA
+
+[Visit DABADOA Cloud](https://dabadoa.com/?lang=en) to explore remote monitoring, or [try the browser demo](https://dabadoa.com/demo/?lang=en) with sample data. Community keeps your readings on your PC.
+
+[Compare two temperature traces on LinkedIn](https://www.linkedin.com/posts/dabadoa-sws-b65a4b458_modbustcp-plc-industrialautomation-ugcPost-7543275278345744384-nskH/) · [Read the Korean PLC tutorials on Naver Blog](https://blog.naver.com/dabadoa)
+
 ## Screenshots
 
 **PLC connection and tags** · This example connects to a Modbus TCP simulator on the same PC. Set the address, data type and scale for each tag.

@@ -6,6 +6,12 @@
 
 **웹에서 PLC 한 대와 태그 1~16개를 설정하고 온도와 압력을 한 차트에서 비교하세요.** Community 0.3.0은 이 PC에서 동작하며 CSV를 로컬에 저장합니다. 계정이나 데이터베이스가 필요 없고 클라우드로 전송하지 않습니다.
 
+### DABADOA 더 알아보기
+
+현장 밖에서 설비 데이터를 확인하려면 [DABADOA 클라우드](https://dabadoa.com/?lang=ko)를 살펴보거나 [예제 데이터로 대시보드 체험하기](https://dabadoa.com/demo/?lang=ko)를 눌러 보세요. Community의 측정값은 PC에만 저장됩니다.
+
+[네이버 블로그에서 PLC 실습 읽기](https://blog.naver.com/dabadoa) · [LinkedIn에서 두 온도 그래프 비교하기 · 영문](https://www.linkedin.com/posts/dabadoa-sws-b65a4b458_modbustcp-plc-industrialautomation-ugcPost-7543275278345744384-nskH/)
+
 ## 화면 미리보기
 
 **PLC 연결과 태그 설정** · 같은 PC에서 실행한 가상 PLC에 Modbus TCP로 연결하는 예제입니다. 주소와 데이터형, 스케일을 태그마다 지정합니다.
